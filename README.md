@@ -1,4 +1,4 @@
-# \[CAU\] Principles of Programming Languages
+# \[CAU\] Principles of Programming Language
 
 <table>
   <tr>
