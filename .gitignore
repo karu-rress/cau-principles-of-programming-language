@@ -1,11 +1,16 @@
-*.exe
-main
+# .gitignore
 
+# Environment
+.vscode/
+*.code-workspace
+
+# Compiled
 build/
+parser
+*.exe
 
+# Reports
 *.pdf
 *.hwp
-
-2023*/
 
 *.zip

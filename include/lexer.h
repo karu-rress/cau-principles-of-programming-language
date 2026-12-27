@@ -1,13 +1,13 @@
 /**
- * 
+ *
  * lexer.h
- * 
+ *
  * This file contains the declaration of the lexer class.
- * 
+ *
  */
 
-#ifndef __LEXER_H__
-#define __LEXER_H__
+#ifndef _LEXER_H_
+#define _LEXER_H_
 
 #include <string>
 

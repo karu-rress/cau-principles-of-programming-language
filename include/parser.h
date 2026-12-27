@@ -1,13 +1,13 @@
 /**
- * 
+ *
  * parser.h
- * 
+ *
  * This file contains the declaration of the parser class.
- * 
+ *
  */
 
-#ifndef __PARSER_H__
-#define __PARSER_H__
+#ifndef _PARSER_H_
+#define _PARSER_H_
 
 #include <map>
 #include <optional>
@@ -62,4 +62,4 @@ private:
     void take_next_token();
 };
 
-#endif // __PARSER_H__
+#endif // _PARSER_H_

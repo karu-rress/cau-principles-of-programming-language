@@ -7,8 +7,8 @@
  *
  */
 
-#ifndef __ENUMS_H__
-#define __ENUMS_H__
+#ifndef _ENUMS_H_
+#define _ENUMS_H_
 
 #include <ostream>
 
@@ -41,4 +41,4 @@ enum class Token : int {
 std::ostream &operator<<(std::ostream &os, CharClass char_class);
 std::ostream &operator<<(std::ostream &os, Token token);
 
-#endif // __ENUMS_H__
+#endif // _ENUMS_H_

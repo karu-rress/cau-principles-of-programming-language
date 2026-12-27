@@ -1,7 +1,7 @@
 #include <iostream>
 #include <sstream>
 
-#include "include/parser.h"
+#include "parser.h"
 
 using namespace std;
 

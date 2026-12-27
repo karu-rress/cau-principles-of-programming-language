@@ -6,11 +6,9 @@
  *
  */
 
+#include "lexer.h"
+
 #include <map>
-#include <utility>
-
-#include "../include/lexer.h"
-
 
 #include <iostream>
 ////////////// PUBLIC //////////////
@@ -79,14 +77,14 @@ void lexer::get_char() {
 
 void lexer::lookup(char ch) {
     static const std::map<char, Token> lookup_table = {
-        { '=', Token::ASSIGN_OP_INCOMPLETE },
-        { '+', Token::ADD_OP },
-        { '-', Token::SUB_OP },
-        { '*', Token::MULT_OP },
-        { '/', Token::DIV_OP },
-        { '(', Token::LEFT_PAREN },
-        { ')', Token::RIGHT_PAREN },
-        { ';', Token::SEMICOLON },
+        {'=', Token::ASSIGN_OP_INCOMPLETE},
+        {'+', Token::ADD_OP},
+        {'-', Token::SUB_OP},
+        {'*', Token::MULT_OP},
+        {'/', Token::DIV_OP},
+        {'(', Token::LEFT_PAREN},
+        {')', Token::RIGHT_PAREN},
+        {';', Token::SEMICOLON},
     };
 
     if (lookup_table.contains(ch)) {

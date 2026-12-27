@@ -6,12 +6,12 @@
  *
  */
 
+#include "parser.h"
+
 #include <algorithm>
 #include <format>
 #include <fstream>
 #include <iostream>
-
-#include "../include/parser.h"
 
 using namespace std;
 using data_t = double;
@@ -95,7 +95,7 @@ optional<data_t> parser::expression() {
     Token t = lex.get_next_token(); // operator
 
     optional<data_t> term2 = term_tail();
-    
+
     if (t == Token::UNKNOWN) {
         error_message = "(Error) Unknown operator.";
         return nullopt;
