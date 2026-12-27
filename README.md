@@ -105,4 +105,3 @@ A parser that determines whether the input program follows the LL(1) grammar pre
 - [`main.cpp`](main.cpp): The main entry point of the application.
 - [`Makefile`](Makefile): The build configuration file.
 - [`README.md`](README.md): The documentation file for the project.
-```
